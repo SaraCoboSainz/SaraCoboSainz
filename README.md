@@ -74,6 +74,34 @@ I work with reporting, Excel, Power Query, Power BI and Python automations in a 
 - Microsoft Word technical documentation
 - Excel VBA and macros
 
+### Featured Projects
+
+#### Energy Trading By Technology Dashboard
+
+Power BI dashboard that analyzes how electricity is scheduled by technology in the Spanish day-ahead market, using public data from OMIE.
+
+The dashboard was designed to identify:
+- Which technologies supply the Spanish electricity system
+- How much do they contribute?
+- How does their behaviour change over time?
+
+Project Objective
+
+- Build a reproducible pipeline that downloads and cleans OMIE data  
+- Model the data in a star schema with consistent DAX measures  
+- Provide a clear, decision-oriented dashboard to explore the energy mix
+
+Key concepts applied:
+python: pandas and request;
+calculate mean MW per hour and sum of MWh per hour;
+filter context in DAX;
+dynamic segmentation;
+CALCULATE;
+star schema modelling;
+HTML KPI components;
+business-focused storytelling.
+[View Project](https://github.com/SaraCoboSainz/Energy-Trading-By-Technology-Dashboard.git)
+
 ### Let's connect
 
 <!-- Email -->
