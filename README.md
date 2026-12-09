@@ -74,7 +74,7 @@ I work with reporting, Excel, Power Query, Power BI and Python automations in a 
 - Microsoft Word technical documentation
 - Excel VBA and macros
 
-### Featured Projects
+### ⚙️Featured Projects
 
 #### Energy Trading By Technology Dashboard
 
@@ -92,14 +92,15 @@ Project Objective
 - Provide a clear, decision-oriented dashboard to explore the energy mix
 
 Key concepts applied:
-python: pandas and request;
-calculate mean MW per hour and sum of MWh per hour;
-filter context in DAX;
-dynamic segmentation;
-CALCULATE;
-star schema modelling;
-HTML KPI components;
-business-focused storytelling.
+- python: pandas and request;
+- calculate mean MW per hour and sum of MWh per hour;
+- filter context in DAX;
+- dynamic segmentation;
+- CALCULATE;
+- star schema modelling;
+- HTML KPI components;
+- business-focused storytelling.
+
 [View Project](https://github.com/SaraCoboSainz/Energy-Trading-By-Technology-Dashboard.git)
 
 ### Let's connect
